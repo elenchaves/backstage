@@ -54,7 +54,7 @@ const CONTEUDO = {
       tag: "Poema 04",
       titulo: "Curvas",
       trecho:
-        "Ao insistir em algo que parecia já estar perdido, eu pude perceber que\neu posso esquecer as falhas do passado e aproveitar o presente,\naproveitar esse seu beijo que faz eu me sentir nas nuvens, esse seu\nabraço que me protege de toda tristeza e desânimo, posso\naproveitar esse seu toque que causa arrepios pelo meu corpo.\nPosso fazer do hoje um dia de lembranças agradáveis no futuro.\nQuero fazer com que as alegrias superem as tristezas, que cada dia\nseja um dia para dizer tudo valeu a pena, todo o passado errado\nestá sendo compreendido como curvas no caminho que fizeram\ncom que nossa viagem neste mundo fosse mais arriscada, intensa e\nprazerosa.",
+        "Ao insistir em algo que parecia já estar perdido, eu pude perceber que\neu posso esquecer as falhas do passado e aproveitar o presente,\naproveitar esse seu beijo que faz eu me sentir nas nuvens, esse seu\nabraço que me protege de toda tristeza e desânimo, posso\naproveitar esse seu toque que causa arrepios pelo meu corpo.\nPosso fazer do hoje um dia de lembranças agradáveis no futuro.\nQuero fazer com que as alegrias superem as tristezas, que cada dia\nseja um dia para dizer: tudo valeu a pena, todo o passado errado\nestá sendo compreendido como curvas no caminho que fizeram\ncom que nossa viagem neste mundo fosse mais arriscada, intensa e\nprazerosa.",
       
     },
     {
