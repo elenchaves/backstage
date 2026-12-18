@@ -256,3 +256,14 @@ h1 {
 .back-link:hover {
   color: var(--text-main);
 }
+
+.poem-card .excerpt-box {
+  font-style: normal;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+  padding: 1.1rem 1.15rem;
+  background: rgba(14, 14, 16, 0.55);
+  border-left-color: var(--amp-amber);
+}

@@ -228,3 +228,9 @@ button:active {
   margin: 0.75rem 0 1.5rem 0;
   line-height: 1.5;
 }
+.build-note {
+  margin: -0.25rem 0 1.1rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.68);
+}
