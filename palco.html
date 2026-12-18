@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palco Principal // Setlist de Aniversário</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/palco.css" />
+</head>
+<body>
+
+  <main class="stage-container">
+    <header class="stage-header">
+      <div class="vip-pill">
+        <span class="led"></span>
+        <span>Backstage Liberado // Edição Especial</span>
+      </div>
+      <h1>Setlist da Amizade</h1>
+      <p class="stage-subtitle">
+        Mesmo com o tempo e a distância fazendo o papel deles, algumas frequências não saem do ar. Escolha uma faixa abaixo:
+      </p>
+    </header>
+
+    <nav class="tabs-nav" aria-label="Categorias de prêmios">
+      <button type="button" class="tab-btn active" data-tab="musicas">01 // Músicas</button>
+      <button type="button" class="tab-btn" data-tab="filmes">02 // Filmes</button>
+      <button type="button" class="tab-btn" data-tab="poemas">03 // Poemas</button>
+    </nav>
+
+    <section id="cardsFeed" class="cards-feed" aria-live="polite">
+      <!-- Os cartões são renderizados pelo palco.js -->
+    </section>
+
+    <footer class="stage-footer">
+      <a href="index.html" class="back-link">← Voltar para a entrada</a>
+    </footer>
+  </main>
+
+  <script src="assets/js/palco.js"></script>
+</body>
+</html>

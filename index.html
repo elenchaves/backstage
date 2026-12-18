@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acesso Restrito // Backstage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/backstage.css" />
+</head>
+<body>
+
+  <main class="backstage-pass" id="cardContainer">
+    <div class="pass-lanyard"></div>
+
+    <div class="badge-tag">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="badgeStatus">Acesso Restrito // VIP</span>
+    </div>
+
+    <section id="authSection">
+      <h1>Passe de Backstage</h1>
+      <p class="subtitle">
+        Você escaneou o código certo, mas o palco só abre para o verdadeiro aniversariante. Prove que é você:
+      </p>
+
+      <div class="challenge-box">
+        <span class="challenge-label">Verificação de Segurança</span>
+        <p class="challenge-question" id="questionText"></p>
+      </div>
+
+      <form class="input-group" id="authForm" autocomplete="off">
+        <input
+          type="text"
+          id="answerInput"
+          placeholder="Digite sua resposta aqui..."
+          required
+        />
+        <button type="submit">Destravar Acesso</button>
+      </form>
+
+      <p class="feedback" id="feedbackMsg" role="alert"></p>
+
+      <button type="button" class="hint-btn" id="hintBtn">Precisa de uma dica?</button>
+      <p class="hint-text" id="hintText"></p>
+    </section>
+
+    <section class="unlocked-panel" id="unlockedSection">
+      <h1>Acesso Liberado! 🤘</h1>
+      <p>
+        Credencial confirmada. Prepara o fone ou aumenta o som: sua jornada começa agora.
+      </p>
+      <button type="button" id="enterStageBtn">Entrar no Palco Principal</button>
+    </section>
+  </main>
+
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
