@@ -47,7 +47,7 @@ const CONTEUDO = {
       tag: "Poema 03",
       titulo: "Quero...",
       trecho:
-        "Quero te amar, sim te amar\n\nQuero sentir teu olhar ao passar pelo meu corpo\n\nQuero sentir seus beijos, sentir seus lábios ao tocar os meus e\nnesse mesmo momento sentir um frio na barriga.\n\nQuero sentir teu toque, suas mãos ao deslizar pelo meu corpo.\n\nQuero ouvir sua respiração cada vez mais ofegante ao sentir o\nperfume do meu cabelo\n\nQuero ouvir você dizer que eu sou seu sonho realizado\n\nQuero viver ao seu lado por toda a eternidade, mesmo que essa\neternidade seja resumida em um dia.",
+        "Quero te amar, sim te amar\n\nQuero sentir teu olhar ao passar pelo meu corpo\n\nQuero sentir seus beijos, sentir seus lábios ao tocar os meus e\nnesse mesmo momento sentir um frio na barriga.\n\nQuero sentir teu toque, O deslizar de suas mãos pelo meu corpo.\n\nQuero ouvir sua respiração cada vez mais ofegante ao sentir o\nperfume do meu cabelo\n\nQuero ouvir você dizer que eu sou seu sonho realizado\n\nQuero viver ao seu lado por toda a eternidade, mesmo que essa\neternidade seja resumida em um dia.",
       
     },
     {
